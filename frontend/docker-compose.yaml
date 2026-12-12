@@ -2,8 +2,8 @@ services:
   portfolio:
     build:
       context: .
-    image: blog
-    container_name: blog
+    image: bloghub
+    container_name: bloghub
     restart: unless-stopped
     ports:
       - "127.0.0.1:3001:80"
